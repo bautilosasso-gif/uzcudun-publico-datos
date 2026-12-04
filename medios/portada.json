@@ -16,7 +16,15 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.youtube.com/watch?v=oiRoUnb9I1U",
-   "boton": "Ver en Motor Digital Press"
+   "boton": "Ver en Motor Digital Press",
+   "media": [
+    {
+     "tipo": "video",
+     "id": "oiRoUnb9I1U",
+     "alt": "Ezequiel Heim, el mejor vendedor de usados de Toyota, en Motor Digital Press",
+     "credito": "Video: Motor Digital Press"
+    }
+   ]
   },
   {
    "medio": "La Voz del Pueblo",
@@ -31,7 +39,15 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lavozdelpueblo.com.ar/uzcudun-tiene-a-uno-de-los-mejores-vendedores-de-toyota-en-argentina",
-   "boton": "Leer la nota en La Voz del Pueblo"
+   "boton": "Leer la nota en La Voz del Pueblo",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/F8gJpQRtNk4RnM7IP_dpIEDYA9c=/1200x630/smart/filters:format(jpeg):quality(70)/https://lvdp.cdnartic.ar/media/2026/11/heim.webp",
+     "alt": "Un asesor de Uzcudun, premiado por Toyota como el mejor en usados",
+     "credito": "Foto: La Voz del Pueblo"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -46,7 +62,8 @@
    "cita": "Esto no es solo para mí, sino también para la firma entera",
    "cita_de": "Ezequiel Heim, en LU24",
    "link": "https://www.lu24.com.ar/locales/audio-estoy-muy-feliz-por-este-logro-aunque-no-cambia-en-nada-hay-que-seguir-tra",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": []
   },
   {
    "medio": "La Dorrego",
@@ -61,7 +78,27 @@
    "cita": "",
    "cita_de": "",
    "link": "https://ladorrego.com.ar/2026/11/05/un-concurso-que-enamora-8-vehiculos-en-premios-para-las-24-horas-de-la-corvina-negra/",
-   "boton": "Leer la nota en La Dorrego"
+   "boton": "Leer la nota en La Dorrego",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   },
   {
    "medio": "La Voz del Pueblo",
@@ -76,7 +113,15 @@
    "cita": "Es un motivo de orgullo para la empresa, la ciudad y la marca",
    "cita_de": "La Voz del Pueblo",
    "link": "https://www.lavozdelpueblo.com.ar/el-mejor-vendedor-de-toyota-en-el-pais-es-ezequiel-heim-de-uzcudun",
-   "boton": "Leer la nota en La Voz del Pueblo"
+   "boton": "Leer la nota en La Voz del Pueblo",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/FHGRoIbuD87qCN1D9-7qn68UELU=/1200x630/smart/filters:format(jpeg):quality(70)/https://lvdp.cdnartic.ar/media/2026/11/uzcudun.webp",
+     "alt": "El mejor vendedor de Toyota en el país es Ezequiel Heim, de Uzcudun",
+     "credito": "Foto: La Voz del Pueblo"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -91,7 +136,8 @@
    "cita": "Estoy muy contento",
    "cita_de": "Ezequiel Heim, en LU24",
    "link": "https://www.lu24.com.ar/locales/el-mejor-vendedor-de-toyota-en-el-pais-es-ezequiel-heim-de-uzcudun-sa",
-   "boton": "Leer la nota en LU24 Radio Tres Arroyos"
+   "boton": "Leer la nota en LU24 Radio Tres Arroyos",
+   "media": []
   },
   {
    "medio": "La Voz del Pueblo",
@@ -106,7 +152,33 @@
    "cita": "Es un honor que el Club Cazadores nos convoque",
    "cita_de": "Eduardo Uzcudun, en La Voz del Pueblo",
    "link": "https://www.lavozdelpueblo.com.ar/las-24-tendra-una-edicion-especial-y-recargada-con-8-vehiculos-en-juego",
-   "boton": "Leer la nota en La Voz del Pueblo"
+   "boton": "Leer la nota en La Voz del Pueblo",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/rZHzjuZLu0XgyfdojN9jYcZ3Izc=/1200x630/smart/filters:format(jpeg):quality(70)/https://lvdp.cdnartic.ar/media/2026/10/cazadores_24_horas_8.webp",
+     "alt": "Las 24 tendrá una edición especial y recargada: con 8 vehículos en juego",
+     "credito": "Foto: La Voz del Pueblo"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   },
   {
    "medio": "El Orden de Pringles",
@@ -121,7 +193,33 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.elorden.com/noticias/2026/10/30/27282-presentaron-la-65-edicion-de-las-24-horas-de-la-corvina-negra-pondran-ocho-vehiculos-0-km-en-juego",
-   "boton": "Leer la nota en El Orden de Pringles"
+   "boton": "Leer la nota en El Orden de Pringles",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://elorden-s3.cdn.net.ar/s3i233/2026/10/elorden/images/02/83/75/2837515_f61a5f098cdbf01e3de0702a02dbec76b24c2746c61a04d2ee059ada217c39a7/lg.webp?_v=v3-51",
+     "alt": "Presentaron la 65ª edición de las \"24 Horas de la Corvina Negra\": pondrán ocho vehículos 0 km en juego",
+     "credito": "Foto: El Orden de Pringles"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -136,7 +234,27 @@
    "cita": "Para nosotros es un sueño poner ocho autos",
    "cita_de": "Eduardo Uzcudun, en LU24",
    "link": "https://www.lu24.com.ar/deportes/audio-uzcudun-y-el-club-cazadores-una-relacion-intachable-que-hace-posible-el-mu",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   },
   {
    "medio": "Un Camino Hasta Vos Producciones",
@@ -151,7 +269,33 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.youtube.com/watch?v=_p5ZidNyvTE",
-   "boton": "Ver en Un Camino Hasta Vos Producciones"
+   "boton": "Ver en Un Camino Hasta Vos Producciones",
+   "media": [
+    {
+     "tipo": "video",
+     "id": "_p5ZidNyvTE",
+     "alt": "Uzcudun presentó los ocho Toyota de la Corvina Negra 2027",
+     "credito": "Video: Un Camino Hasta Vos Producciones"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -166,7 +310,21 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lu24.com.ar/locales/audio-uzcudun-sa-invita-a-probar-el-nuevo-toyota-yaris-cross-en-una-jornada-de-t",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-2",
+     "alt": "Toyota Yaris Cross en la ruta",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -181,7 +339,21 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lu24.com.ar/campo/toyota-uzcudun-se-presento-en-expo-rural-y-destaco-el-exito-del-yaris-cross",
-   "boton": "Leer la nota en LU24 Radio Tres Arroyos"
+   "boton": "Leer la nota en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-2",
+     "alt": "Toyota Hilux de frente",
+     "credito": "Foto: Toyota Argentina"
+    }
+   ]
   },
   {
    "medio": "La Voz del Pueblo",
@@ -196,7 +368,27 @@
    "cita": "La gente viene en familia, está mucho más relajada",
    "cita_de": "asesores de Uzcudun, en La Voz del Pueblo",
    "link": "https://www.lavozdelpueblo.com.ar/la-rural-vivio-un-sabado-atractivo-y-con-mucho-publico",
-   "boton": "Leer la nota en La Voz del Pueblo"
+   "boton": "Leer la nota en La Voz del Pueblo",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/xgaXpSrllD1Vby6JrDNXh6soHr4=/1200x630/smart/filters:format(jpeg):quality(70)/https://lvdp.cdnartic.ar/media/2026/09/rural_49.webp",
+     "alt": "La Rural vivió un sábado atractivo y con mucho público",
+     "credito": "Foto: La Voz del Pueblo"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-2",
+     "alt": "Toyota Hilux de frente",
+     "credito": "Foto: Toyota Argentina"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -211,7 +403,21 @@
    "cita": "El fin de semana uno está relajado, conoce, pasea",
    "cita_de": "Juan Lezcano, en LU24",
    "link": "https://www.lu24.com.ar/locales/audio-uzcudun-sa-estara-presente-en-la-expo-rural-con-propuestas-especiales-para",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-2",
+     "alt": "Toyota Hilux de frente",
+     "credito": "Foto: Toyota Argentina"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -226,7 +432,21 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lu24.com.ar/locales/la-electrificacion-llego-y-uzcudun-ya-esta-preparado",
-   "boton": "Leer la nota en LU24 Radio Tres Arroyos"
+   "boton": "Leer la nota en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "rav4-1",
+     "alt": "Toyota RAV4 híbrida",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "rav4-2",
+     "alt": "Toyota RAV4",
+     "credito": "Foto: Toyota Argentina"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -241,7 +461,21 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lu24.com.ar/locales/uzcudun-s-a-presento-el-nuevo-toyota-yaris-cross-una-prueba-de-eficiencia-y-tecnologia",
-   "boton": "Leer la nota en LU24 Radio Tres Arroyos"
+   "boton": "Leer la nota en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-2",
+     "alt": "Toyota Yaris Cross en la ruta",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -256,7 +490,21 @@
    "cita": "Viene creciendo el Yaris Cross, es muy completo en tecnología y seguridad",
    "cita_de": "Federico Sode, en LU24",
    "link": "https://www.lu24.com.ar/locales/el-yaris-cross-de-uzcudun-en-la-fiesta-del-trigo-audio",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "Ecos Diarios",
@@ -271,7 +519,33 @@
    "cita": "",
    "cita_de": "",
    "link": "https://elecos.com.ar/uzcudun-presento-en-necochea-el-nuevo-toyota-yaris-cross-con-un-evento-lleno-de-musica-y-tecnologia",
-   "boton": "Leer la nota en Ecos Diarios"
+   "boton": "Leer la nota en Ecos Diarios",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/-piIaMngZ3RyfWreDFBgxG90fIY=/1200x630/smart/filters:format(jpeg):quality(70)/https://elecos.cdnartic.ar/media/2026/02/toyota_cross.jpeg",
+     "alt": "Uzcudun presentó en Necochea el nuevo Toyota Yaris Cross con un evento lleno de música y tecnología",
+     "credito": "Foto: Ecos Diarios"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-2",
+     "alt": "Toyota Yaris Cross en la ruta",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "NdeN · Noticias de Necochea",
@@ -286,7 +560,33 @@
    "cita": "",
    "cita_de": "",
    "link": "https://nden.com.ar/nota/35756/el-suv-hibrido-que-faltaba-uzcudun-presento-el-toyota-yaris-cross-en-necochea/",
-   "boton": "Leer la nota en NdeN"
+   "boton": "Leer la nota en NdeN",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://nden.com.ar/uploads/noticias/2/2026/02/fa04034e2534fb600a8f74833d44eb2bf9eaadf9.jpg",
+     "alt": "El SUV híbrido que faltaba: Uzcudun presentó el Toyota Yaris Cross en Necochea",
+     "credito": "Foto: NdeN"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-2",
+     "alt": "Toyota Yaris Cross en la ruta",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -301,7 +601,27 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.lu24.com.ar/regionales/uzcudun-presento-en-necochea-el-nuevo-toyota-yaris-cross-audio",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-2",
+     "alt": "Toyota Yaris Cross en la ruta",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-3",
+     "alt": "Toyota Yaris Cross de perfil",
+     "credito": "Foto: Toyota"
+    }
+   ]
   },
   {
    "medio": "NEC Radio 98.3",
@@ -316,7 +636,15 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.youtube.com/watch?v=6LOf5E1UVL0",
-   "boton": "Escuchar en NEC Radio 98.3"
+   "boton": "Escuchar en NEC Radio 98.3",
+   "media": [
+    {
+     "tipo": "video",
+     "id": "6LOf5E1UVL0",
+     "alt": "Toyota Uzcudun en «Esta Mañana», de NEC Radio",
+     "credito": "Video: NEC Radio 98.3"
+    }
+   ]
   },
   {
    "medio": "Zabeca Productora",
@@ -331,7 +659,15 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.youtube.com/watch?v=b5J66aGACfc",
-   "boton": "Ver en Zabeca Productora"
+   "boton": "Ver en Zabeca Productora",
+   "media": [
+    {
+     "tipo": "video",
+     "id": "b5J66aGACfc",
+     "alt": "Uzcudun en Zabeca: la transmisión en vivo",
+     "credito": "Video: Zabeca Productora"
+    }
+   ]
   },
   {
    "medio": "El Eco de Tandil",
@@ -346,7 +682,15 @@
    "cita": "",
    "cita_de": "",
    "link": "https://www.eleco.com.ar/club-eleco/10-de-descuento-en-alquiler-de-autos-en-tandil-como-acceder-al-beneficio-con-club-el-eco",
-   "boton": "Leer la nota en El Eco de Tandil"
+   "boton": "Leer la nota en El Eco de Tandil",
+   "media": [
+    {
+     "tipo": "imagen",
+     "src": "https://cdnartic.ar/153bKiaxC4pMdKFh4A7DNBoh62c=/1200x630/smart/filters:format(jpeg):quality(70)/https://eleco.cdnartic.ar/media/2026/09/uzcudun_tandil.webp",
+     "alt": "10% de descuento en alquiler de autos en Tandil: cómo acceder al beneficio con Club El Eco",
+     "credito": "Foto: El Eco de Tandil"
+    }
+   ]
   },
   {
    "medio": "LU24 Radio Tres Arroyos",
@@ -361,7 +705,27 @@
    "cita": "Es un orgullo poder acompañar semejante evento",
    "cita_de": "posventa de Uzcudun, en LU24",
    "link": "https://www.lu24.com.ar/deportes/uzcudun-toyota-acompana-las-24con-beneficios-a-sus-clientes",
-   "boton": "Escuchar en LU24 Radio Tres Arroyos"
+   "boton": "Escuchar en LU24 Radio Tres Arroyos",
+   "media": [
+    {
+     "tipo": "foto",
+     "clave": "yaris-cross-1",
+     "alt": "Toyota Yaris Cross",
+     "credito": "Foto: Toyota"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-1",
+     "alt": "Toyota Hilux",
+     "credito": "Foto: Toyota Argentina"
+    },
+    {
+     "tipo": "foto",
+     "clave": "hilux-playa-uzcudun",
+     "alt": "Una Hilux en la playa al atardecer",
+     "credito": "Foto: Uzcudun"
+    }
+   ]
   }
  ]
 }
